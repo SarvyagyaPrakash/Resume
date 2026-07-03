@@ -55,17 +55,4 @@ Welcome! This repository summarizes the professional profile, skills, projects, 
 
 ---
 
-## Connect with Me
-
-- **LinkedIn:** [Your Profile](#)
-- **GitHub:** [Your Profile](#)
-- **LeetCode:** [Your Profile](#)
-
----
-
-## Summary
-A dedicated AI/ML enthusiast with hands-on experience in backend development, AI system design, and frontend engineering. Eager to contribute to innovative projects and solve real-world problems using cutting-edge technologies.
-
----
-
 Feel free to explore the projects and reach out for collaborations or opportunities!
